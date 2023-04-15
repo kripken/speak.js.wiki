@@ -1,1 +1,1 @@
-Welcome to the speak.js wiki!
+This project is not maintained, see others
